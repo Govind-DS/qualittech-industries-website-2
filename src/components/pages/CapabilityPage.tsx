@@ -385,13 +385,13 @@ export const CapabilityPage: React.FC<CapabilityPageProps> = ({ slug, onNavigate
           <div className="mb-6 sm:mb-8">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#017AC3]/10 text-[11px] sm:text-xs font-mono font-bold text-[#017AC3] uppercase mb-2">
               <Cpu className="w-3.5 h-3.5" />
-              <span>4 Specialized Workstations &bull; 2&times;2 Precision Fleet</span>
+              <span>{capabilityData.featuredMachines.length} Specialized Workstations &bull; Precision Fleet</span>
             </div>
             <h2 className="text-xl sm:text-3xl lg:text-4xl font-extrabold text-[#061522] tracking-tight">
               Featured Machinery & High-Detail Specifications
             </h2>
             <p className="mt-1 text-slate-600 text-xs sm:text-base max-w-2xl leading-relaxed">
-              Inspect our 4 primary production units driving high-precision output, tight tolerances, and consistent quality for this capability.
+              Inspect our {capabilityData.featuredMachines.length} primary production units driving high-precision output, tight tolerances, and consistent quality for this capability.
             </p>
           </div>
 

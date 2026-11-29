@@ -24,6 +24,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigate, currentRoute = 'home
     { label: 'About', href: '#about' },
     { label: 'Why QTI', href: '#why-qti' },
     { label: 'Capabilities', href: '#capabilities' },
+    { label: 'Products', href: '#parts' },
     { label: 'Our Achievements', href: '#achievements' },
     { label: 'Our Customers', href: '#customers' },
     { label: 'Industries', href: '#industries' },

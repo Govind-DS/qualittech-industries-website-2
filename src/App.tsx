@@ -66,12 +66,13 @@ export const App: React.FC = () => {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } else {
       // Anchors like 'about', 'contact', 'capabilities', etc.
+      const anchorId = cleaned.split('?')[0];
       if (currentRoute !== 'home') {
         history.pushState(null, '', window.location.pathname);
         setCurrentRoute('home');
       }
       setTimeout(() => {
-        const el = document.getElementById(cleaned);
+        const el = document.getElementById(anchorId);
         if (el) {
           el.scrollIntoView({ behavior: 'smooth' });
         }

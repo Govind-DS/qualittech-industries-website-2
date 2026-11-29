@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { MapPin, Clock, Send, CheckCircle2, ArrowUpRight, ShieldCheck } from 'lucide-react';
 import SectionHeading from '../ui/SectionHeading';
 import SkewButton from '../ui/SkewButton';
@@ -15,6 +15,28 @@ export const ContactSection: React.FC = () => {
     requirement: 'CNC Machining',
     message: '',
   });
+
+  useEffect(() => {
+    const handleHash = () => {
+      if (typeof window !== 'undefined' && window.location.hash.includes('part=')) {
+        const queryPart = window.location.hash.split('?')[1];
+        if (queryPart) {
+          const params = new URLSearchParams(queryPart);
+          const partName = params.get('part');
+          if (partName) {
+            setFormData((prev) => ({
+              ...prev,
+              requirement: 'Sheet Metal Pressing',
+              message: `RFQ Enquiry regarding: ${partName}\n\nPlease share lead time, tooling availability, and commercial quote.`,
+            }));
+          }
+        }
+      }
+    };
+    handleHash();
+    window.addEventListener('hashchange', handleHash);
+    return () => window.removeEventListener('hashchange', handleHash);
+  }, []);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();

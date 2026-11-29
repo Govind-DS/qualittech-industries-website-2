@@ -82,6 +82,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 { label: 'About Qualitech', href: '#about' },
                 { label: 'Why QTI', href: '#why-qti' },
                 { label: 'Core Capabilities', href: '#capabilities' },
+                { label: 'Manufactured Parts & Products', href: '#parts' },
                 { label: 'Our Achievements', href: '#achievements' },
                 { label: 'Our Customers', href: '#customers' },
                 { label: 'Industries Served', href: '#industries' },
