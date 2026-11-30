@@ -13,7 +13,7 @@ export const IndustriesSection: React.FC = () => {
       description:
         'Sheet metal fabricated brackets, turned shafts, and structural weldments engineered for severe duty cycles and dynamic vibration resistance.',
       highlights: ['Chassis Brackets', 'Suspension Mounts', 'Commercial Cab Structures'],
-      image: '/images/welding-hero.jpg',
+      image: '/images/commercial-vehicles-automotive.png',
     },
     {
       icon: <Cpu className="w-6 h-6 text-[#017AC3]" />,
