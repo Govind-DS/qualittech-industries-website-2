@@ -91,23 +91,22 @@ export const AbstractTechnicalVisual: React.FC<AbstractTechnicalVisualProps> = (
     );
   }
 
-  // 2. LASER CUTTING VISUAL WITH AUTHENTIC SWING III 3015 MACHINE PHOTO
+  // 2. LASER CUTTING VISUAL WITH WHITE BACKGROUND MACHINE PHOTO
   if (type === 'laser') {
     return (
-      <div className={`w-full aspect-[4/3] rounded-xl bg-slate-950 border border-slate-200/90 relative overflow-hidden shadow-lg group ${className}`}>
-        {/* Real Production Machine Image */}
-        <img
-          src="/images/laser-cutting-hero.jpg"
-          alt="SWING III 3015 Penta Laser Cutting Machine"
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
-        />
-
-        {/* Blueprint Vignette & Frosted Ring */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30 pointer-events-none" />
-        <div className="absolute inset-0 ring-1 ring-inset ring-white/20 rounded-xl pointer-events-none" />
+      <div className={`w-full aspect-[4/3] rounded-xl bg-white border border-slate-200/90 relative overflow-hidden shadow-md group ${className}`}>
+        {/* Machine Image on Pure White Background */}
+        <picture>
+          <source srcSet="/images/laser-cutting-white-bg.webp" type="image/webp" />
+          <img
+            src="/images/laser-cutting-white-bg.png"
+            alt="SWING III 3015 Penta Laser Cutting Machine"
+            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
+          />
+        </picture>
 
         {/* Machine Badging */}
-        <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5 px-2 py-0.5 rounded bg-slate-950/80 backdrop-blur-md border border-white/10 text-white text-[10px] font-mono">
+        <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5 px-2 py-0.5 rounded bg-slate-950/80 backdrop-blur-md border border-white/10 text-white text-[10px] font-mono shadow-sm">
           <span className="w-1.5 h-1.5 rounded-full bg-[#D71920] animate-pulse" />
           <span className="font-bold text-white">SWING III 3015</span>
           <span className="text-slate-400">|</span>
@@ -115,30 +114,29 @@ export const AbstractTechnicalVisual: React.FC<AbstractTechnicalVisualProps> = (
         </div>
 
         <div className="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between text-[10px] font-mono text-slate-300">
-          <span className="bg-slate-950/70 backdrop-blur-md px-2 py-0.5 rounded border border-white/10 text-[#017AC3] font-bold">CNC FIBER LASER</span>
-          <span className="bg-slate-950/70 backdrop-blur-md px-2 py-0.5 rounded border border-white/10">3000×1500mm</span>
+          <span className="bg-slate-950/75 backdrop-blur-md px-2 py-0.5 rounded border border-white/10 text-[#017AC3] font-bold shadow-sm">CNC FIBER LASER</span>
+          <span className="bg-slate-950/75 backdrop-blur-md px-2 py-0.5 rounded border border-white/10 text-white shadow-sm">3000×1500mm</span>
         </div>
       </div>
     );
   }
 
-  // 3. TOOL MAKING & DIES WITH AUTHENTIC TOOLROOM MACHINE PHOTO
+  // 3. TOOL MAKING & DIES WITH WHITE BACKGROUND MACHINE PHOTO
   if (type === 'tooling') {
     return (
-      <div className={`w-full aspect-[4/3] rounded-xl bg-slate-950 border border-slate-200/90 relative overflow-hidden shadow-lg group ${className}`}>
-        {/* Real Production Toolroom Machine Image */}
-        <img
-          src="/images/tooling-hero.jpg"
-          alt="Toolroom Milling & Die Making Machine"
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
-        />
-
-        {/* Blueprint Vignette & Frosted Ring */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30 pointer-events-none" />
-        <div className="absolute inset-0 ring-1 ring-inset ring-white/20 rounded-xl pointer-events-none" />
+      <div className={`w-full aspect-[4/3] rounded-xl bg-white border border-slate-200/90 relative overflow-hidden shadow-md group ${className}`}>
+        {/* Machine Image on Pure White Background */}
+        <picture>
+          <source srcSet="/images/tooling-white-bg.webp" type="image/webp" />
+          <img
+            src="/images/tooling-white-bg.png"
+            alt="Toolroom Milling & Die Making Machine"
+            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
+          />
+        </picture>
 
         {/* Machine Badging */}
-        <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5 px-2 py-0.5 rounded bg-slate-950/80 backdrop-blur-md border border-white/10 text-white text-[10px] font-mono">
+        <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5 px-2 py-0.5 rounded bg-slate-950/80 backdrop-blur-md border border-white/10 text-white text-[10px] font-mono shadow-sm">
           <span className="w-1.5 h-1.5 rounded-full bg-[#D71920] animate-pulse" />
           <span className="font-bold text-white">TOOLROOM MILLING</span>
           <span className="text-slate-400">|</span>
@@ -146,30 +144,29 @@ export const AbstractTechnicalVisual: React.FC<AbstractTechnicalVisualProps> = (
         </div>
 
         <div className="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between text-[10px] font-mono text-slate-300">
-          <span className="bg-slate-950/70 backdrop-blur-md px-2 py-0.5 rounded border border-white/10 text-[#017AC3] font-bold">PRESS DIES & FIXTURES</span>
-          <span className="bg-slate-950/70 backdrop-blur-md px-2 py-0.5 rounded border border-white/10">&plusmn;0.01mm</span>
+          <span className="bg-slate-950/75 backdrop-blur-md px-2 py-0.5 rounded border border-white/10 text-[#017AC3] font-bold shadow-sm">PRESS DIES & FIXTURES</span>
+          <span className="bg-slate-950/75 backdrop-blur-md px-2 py-0.5 rounded border border-white/10 text-white shadow-sm">&plusmn;0.01mm</span>
         </div>
       </div>
     );
   }
 
-  // 4. HYDRAULIC MACHINES WITH AUTHENTIC 80-TON KOMATSU PRESS PHOTO
+  // 4. HYDRAULIC MACHINES WITH WHITE BACKGROUND MACHINE PHOTO
   if (type === 'hydraulic') {
     return (
-      <div className={`w-full aspect-[4/3] rounded-xl bg-slate-950 border border-slate-200/90 relative overflow-hidden shadow-lg group ${className}`}>
-        {/* Real Production 80-Ton Komatsu Press Image */}
-        <img
-          src="/images/hydraulic-hero.jpg"
-          alt="80-Ton Komatsu Hydraulic & Power Press"
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
-        />
-
-        {/* Blueprint Vignette & Frosted Ring */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30 pointer-events-none" />
-        <div className="absolute inset-0 ring-1 ring-inset ring-white/20 rounded-xl pointer-events-none" />
+      <div className={`w-full aspect-[4/3] rounded-xl bg-white border border-slate-200/90 relative overflow-hidden shadow-md group ${className}`}>
+        {/* Machine Image on Pure White Background */}
+        <picture>
+          <source srcSet="/images/stamping-press-white-bg.webp" type="image/webp" />
+          <img
+            src="/images/stamping-press-white-bg.png"
+            alt="80-Ton Komatsu Hydraulic & Power Press"
+            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
+          />
+        </picture>
 
         {/* Machine Badging */}
-        <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5 px-2 py-0.5 rounded bg-slate-950/80 backdrop-blur-md border border-white/10 text-white text-[10px] font-mono">
+        <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5 px-2 py-0.5 rounded bg-slate-950/80 backdrop-blur-md border border-white/10 text-white text-[10px] font-mono shadow-sm">
           <span className="w-1.5 h-1.5 rounded-full bg-[#D71920] animate-pulse" />
           <span className="font-bold text-white">80-TON KOMATSU</span>
           <span className="text-slate-400">|</span>
@@ -177,30 +174,29 @@ export const AbstractTechnicalVisual: React.FC<AbstractTechnicalVisualProps> = (
         </div>
 
         <div className="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between text-[10px] font-mono text-slate-300">
-          <span className="bg-slate-950/70 backdrop-blur-md px-2 py-0.5 rounded border border-white/10 text-[#017AC3] font-bold">PRESS SHOP</span>
-          <span className="bg-slate-950/70 backdrop-blur-md px-2 py-0.5 rounded border border-white/10">80T CAPACITY</span>
+          <span className="bg-slate-950/75 backdrop-blur-md px-2 py-0.5 rounded border border-white/10 text-[#017AC3] font-bold shadow-sm">PRESS SHOP</span>
+          <span className="bg-slate-950/75 backdrop-blur-md px-2 py-0.5 rounded border border-white/10 text-white shadow-sm">80T CAPACITY</span>
         </div>
       </div>
     );
   }
 
-  // 5. WELDING VISUAL WITH AUTHENTIC ROBOTIC WELDING CELL PHOTO
+  // 5. WELDING VISUAL WITH WHITE BACKGROUND ROBOTIC WELDING PHOTO
   if (type === 'welding') {
     return (
-      <div className={`w-full aspect-[4/3] rounded-xl bg-slate-950 border border-slate-200/90 relative overflow-hidden shadow-lg group ${className}`}>
-        {/* Real Production Robotic Welding Cell Image */}
-        <img
-          src="/images/welding-hero.jpg"
-          alt="Robotic Welding & Megmeet Automation Cell"
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
-        />
-
-        {/* Blueprint Vignette & Frosted Ring */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30 pointer-events-none" />
-        <div className="absolute inset-0 ring-1 ring-inset ring-white/20 rounded-xl pointer-events-none" />
+      <div className={`w-full aspect-[4/3] rounded-xl bg-white border border-slate-200/90 relative overflow-hidden shadow-md group ${className}`}>
+        {/* Machine Image on Pure White Background */}
+        <picture>
+          <source srcSet="/images/welding-white-bg.webp" type="image/webp" />
+          <img
+            src="/images/welding-white-bg.png"
+            alt="Robotic Welding & Megmeet Automation Cell"
+            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
+          />
+        </picture>
 
         {/* Machine Badging */}
-        <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5 px-2 py-0.5 rounded bg-slate-950/80 backdrop-blur-md border border-white/10 text-white text-[10px] font-mono">
+        <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5 px-2 py-0.5 rounded bg-slate-950/80 backdrop-blur-md border border-white/10 text-white text-[10px] font-mono shadow-sm">
           <span className="w-1.5 h-1.5 rounded-full bg-[#D71920] animate-pulse" />
           <span className="font-bold text-white">ROBOTIC WELDING</span>
           <span className="text-slate-400">|</span>
@@ -208,8 +204,8 @@ export const AbstractTechnicalVisual: React.FC<AbstractTechnicalVisualProps> = (
         </div>
 
         <div className="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between text-[10px] font-mono text-slate-300">
-          <span className="bg-slate-950/70 backdrop-blur-md px-2 py-0.5 rounded border border-white/10 text-[#017AC3] font-bold">STRUCTURAL ASSEMBLY</span>
-          <span className="bg-slate-950/70 backdrop-blur-md px-2 py-0.5 rounded border border-white/10">FULL PENETRATION</span>
+          <span className="bg-slate-950/75 backdrop-blur-md px-2 py-0.5 rounded border border-white/10 text-[#017AC3] font-bold shadow-sm">STRUCTURAL ASSEMBLY</span>
+          <span className="bg-slate-950/75 backdrop-blur-md px-2 py-0.5 rounded border border-white/10 text-white shadow-sm">FULL PENETRATION</span>
         </div>
       </div>
     );
