@@ -13,7 +13,7 @@ export const IndustriesSection: React.FC = () => {
       description:
         'Sheet metal fabricated brackets, turned shafts, and structural weldments engineered for severe duty cycles and dynamic vibration resistance.',
       highlights: ['Chassis Brackets', 'Suspension Mounts', 'Commercial Cab Structures'],
-      image: '/images/commercial-vehicles-automotive.png',
+      image: '/images/commercial-vehicles-automotive-bracket.png',
     },
     {
       icon: <Cpu className="w-6 h-6 text-[#017AC3]" />,
@@ -22,7 +22,7 @@ export const IndustriesSection: React.FC = () => {
       description:
         'Stamped blanks, laser cut and punched parts, and protective enclosure frames supporting electronics and power equipment assemblies.',
       highlights: ['Bracket Modules', 'Enclosure Housings', 'Custom Tooling Fixtures'],
-      image: '/images/laser-cutting-hero.jpg',
+      image: '/images/laser-cutting-white-bg.png',
     },
     {
       icon: <Wrench className="w-6 h-6 text-[#017AC3]" />,
@@ -31,7 +31,7 @@ export const IndustriesSection: React.FC = () => {
       description:
         'Pressed, formed, machined and welded parts for industrial machinery, including frames, plates and machine beds.',
       highlights: ['Press Frames', 'Machine Plates', 'Formed Parts'],
-      image: '/images/hydraulic-hero.jpg',
+      image: '/images/stamping-press-white-bg.png',
     },
     {
       icon: <Shield className="w-6 h-6 text-[#017AC3]" />,
@@ -40,7 +40,7 @@ export const IndustriesSection: React.FC = () => {
       description:
         'Laser-profiled sheet metal enclosures, welded frames, and structural assemblies finished with phosphating and durable electrostatic powder coating.',
       highlights: ['Machine Enclosures', 'Powder Coated Panels', 'Phosphate Pre-Treated Parts'],
-      image: '/images/powder-coating-hero.jpg',
+      image: '/images/powder-coating-white-bg.png',
     },
   ];
 
@@ -68,8 +68,8 @@ export const IndustriesSection: React.FC = () => {
               className="bg-white/90 p-7 flex flex-col justify-between h-full border-slate-200/90 hover:border-[#017AC3] shadow-md hover:shadow-2xl hover:shadow-[#017AC3]/12"
             >
               <div>
-                <div className="-mx-7 -mt-7 mb-5 h-40 overflow-hidden rounded-t-2xl bg-slate-100">
-                  <img src={ind.image} alt={ind.title} loading="lazy" className="w-full h-full object-cover" />
+                <div className="-mx-7 -mt-7 mb-5 h-44 overflow-hidden rounded-t-2xl bg-white border-b border-slate-100 flex items-center justify-center p-3 relative">
+                  <img src={ind.image} alt={ind.title} loading="lazy" className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" />
                 </div>
                 <div className="flex items-center justify-between mb-5">
                   <div className="w-12 h-12 rounded-xl bg-[#017AC3]/10 flex items-center justify-center">
