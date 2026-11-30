@@ -13,7 +13,6 @@ import IndustriesSection from './components/sections/IndustriesSection';
 import ProcessSection from './components/sections/ProcessSection';
 import FeaturedCTA from './components/sections/FeaturedCTA';
 import PartsSection from './components/sections/PartsSection';
-import CertificationsSection from './components/sections/CertificationsSection';
 import CareersSection from './components/sections/CareersSection';
 import ContactSection from './components/sections/ContactSection';
 import Footer from './components/layout/Footer';
@@ -130,9 +129,6 @@ export const App: React.FC = () => {
 
               {/* ENGINEERING PROCESS (#process) */}
               <ProcessSection />
-
-              {/* CERTIFICATIONS (#certifications) */}
-              <CertificationsSection />
 
               {/* CAREERS (#careers) */}
               <CareersSection />

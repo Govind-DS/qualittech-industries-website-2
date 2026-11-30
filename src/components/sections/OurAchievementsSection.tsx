@@ -129,6 +129,9 @@ export const OurAchievementsSection: React.FC = () => {
       ref={sectionRef}
       className="scroll-mt-28 py-24 sm:py-32 bg-[#F7FAFC] relative overflow-hidden"
     >
+      {/* Target anchor for certifications */}
+      <div id="certifications" className="absolute -top-28 pointer-events-none" />
+
       {/* Background blueprint grid & subtle QTI blue lighting */}
       <div className="absolute inset-0 blueprint-grid opacity-60 pointer-events-none" />
       <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[800px] h-[450px] bg-[#017AC3]/7 rounded-full blur-3xl pointer-events-none -z-10" />
@@ -139,9 +142,9 @@ export const OurAchievementsSection: React.FC = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <SectionHeading
-          badge="Company Milestones & OEM Recognition"
-          title="OUR ACHIEVEMENTS & AWARDS"
-          subtitle="Built through two decades of engineering discipline, technical capabilities, and customer-driven product development — recognized by Tier-1 automotive leaders."
+          badge="Company Milestones & Quality Certifications"
+          title="OUR ACHIEVEMENTS & CERTIFICATIONS"
+          subtitle="Built through two decades of engineering discipline, certified quality excellence, and customer-driven product development — recognized by Tier-1 automotive leaders."
           align="center"
           className="mb-12"
         />
