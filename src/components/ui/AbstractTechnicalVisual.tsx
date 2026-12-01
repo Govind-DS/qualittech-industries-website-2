@@ -193,30 +193,30 @@ export const AbstractTechnicalVisual: React.FC<AbstractTechnicalVisualProps> = (
     );
   }
 
-  // 5. WELDING VISUAL WITH CLEAN STUDIO ROBOTIC WELDING PHOTO
+  // 5. WELDING VISUAL WITH PHOTOREALISTIC ROBOTIC WELDING CELL PHOTO
   if (type === 'welding') {
     return (
-      <div className={`w-full aspect-[4/3] rounded-xl bg-slate-200 border border-slate-200/90 relative overflow-hidden shadow-lg group ${className}`}>
-        {/* Machine Image on Clean Studio Backdrop */}
+      <div className={`w-full aspect-[4/3] rounded-xl bg-slate-950 border border-slate-200/90 relative overflow-hidden shadow-lg group ${className}`}>
+        {/* Real Production Robotic Welding Cell Image */}
         <picture>
-          <source srcSet="/images/welding-studio-bg.webp" type="image/webp" />
+          <source srcSet="/images/welding-proper-bg.webp" type="image/webp" />
           <img
-            src="/images/welding-studio-bg.png"
-            alt="Robotic Welding & Megmeet Automation Cell"
+            src="/images/welding-proper-bg.png"
+            alt="Robotic Welding & MIG Automation Cell"
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
           />
         </picture>
 
-        {/* Subtle Vignette & Inner Frame */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-black/25 pointer-events-none" />
-        <div className="absolute inset-0 ring-1 ring-inset ring-slate-900/10 rounded-xl pointer-events-none" />
+        {/* Blueprint Vignette & Frosted Ring */}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30 pointer-events-none" />
+        <div className="absolute inset-0 ring-1 ring-inset ring-white/20 rounded-xl pointer-events-none" />
 
         {/* Machine Badging */}
         <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5 px-2 py-0.5 rounded bg-slate-950/80 backdrop-blur-md border border-white/10 text-white text-[10px] font-mono shadow-sm">
           <span className="w-1.5 h-1.5 rounded-full bg-[#D71920] animate-pulse" />
           <span className="font-bold text-white">ROBOTIC WELDING</span>
           <span className="text-slate-400">|</span>
-          <span className="text-[#017AC3] font-semibold">MEGMEET</span>
+          <span className="text-[#017AC3] font-semibold">MIG AUTOMATION</span>
         </div>
 
         <div className="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between text-[10px] font-mono text-slate-300">
